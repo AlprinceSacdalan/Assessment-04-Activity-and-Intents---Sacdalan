@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Assessment04_ActivityandIntents</string>
+
+    <string-array name="Sex">
+        <item>Male</item>
+        <item>Female</item>
+    </string-array>
+</resources>
